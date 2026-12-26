@@ -1,17 +1,31 @@
-# Alex Kolovskiy
+## Alex Kolovskiy · Ecommerce engineer
 
-I’m a lead software engineer working on checkout, payments and subscriptions. I spent nine years at CBDistillery, where my work ranged from adding Apple Pay to building tools that helped staff fix subscription orders before they shipped.
+I help store teams fix checkout failures, recover subscriptions and track what customers actually paid for. I spent [nine years building and running CBDistillery’s ecommerce systems](https://kolovsky.dev/work/cbdistillery/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=experience) and [3,200+ hours supporting one WooCommerce store](https://kolovsky.dev/work/woocommerce-operations/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=woocommerce).
 
-### Three problems I’ve worked on
+**[Discuss a project →](https://kolovsky.dev/contact/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=brief)** &nbsp; · &nbsp; [Run five checkout checks](https://kolovsky.dev/checkout-check/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=checklist) &nbsp; · &nbsp; [hi@kolovsky.dev](mailto:hi@kolovsky.dev)
 
-- **[Which payment method actually funded the order?](https://kolovsky.dev/work/wallets/)** A shopper can open Apple Pay and finish by card. I used confirmed BigCommerce orders to measure wallet usage.
-- **[What will the customer receive next month?](https://kolovsky.dev/work/renewals/)** After a migration left some subscriptions tied to trial products, I built a Laravel tool to preview and repair upcoming renewals in batches.
-- **[Why did one order show up twice?](https://kolovsky.dev/work/purchase-tracking/)** I gave the browser and server events a shared ID so Meta could count each purchase once.
+[![One order. Two purchases? Sample order 1042 has one payment, but the browser reports purchase-1042 and the server reports purchase-9817.](./checkout.svg)](https://kolovsky.dev/work/purchase-tracking/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=receipt)
+
+<details>
+<summary><strong>Would you refund this customer? See what I’d check first.</strong></summary>
+
+I’d look for a second captured payment in the payment provider’s records. In this example there’s only one. The browser and server each reported the same purchase to Meta with a different event ID, so the sale could be counted twice.
+
+I used the same event name and ID for both reports of each purchase. To test the fix, place two separate test orders. Each order should produce one counted purchase, and the two orders should have different IDs.
+
+[Read the GA4 and Meta case study →](https://kolovsky.dev/work/purchase-tracking/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=answer)
+
+</details>
+
+### More from production
+
+- **[A shopper opened Apple Pay but finished by card.](https://kolovsky.dev/work/wallets/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=wallets)** I used the payment method on the confirmed BigCommerce order to measure wallet adoption.
+- **[A trial product was about to ship again.](https://kolovsky.dev/work/renewals/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=renewals)** I built a Laravel tool so staff could preview the next delivery and correct Ordergroove subscriptions in batches.
 
 ### Public projects
 
-- [ShipCheck](https://github.com/alexkolovsky/shipcheck) checks a live site or local build for common launch mistakes in one command.
-- [nvmpin](https://github.com/alexkolovsky/nvmpin) keeps global CLI tools available when you switch Node versions with nvm.
-- [Frutiger Aero Playroom](https://github.com/alexkolovsky/frutiger-aero-playroom) explores the glossy web design of the 2000s with Astro, Three.js and CSS.
+- **[ShipCheck](https://github.com/alexkolovsky/shipcheck)** checks a URL or local build before launch. [See a sample report](https://github.com/alexkolovsky/shipcheck/blob/main/examples/basic-report.md).
+- **[nvmpin](https://github.com/alexkolovsky/nvmpin)** keeps global CLI tools working across Node.js versions.
+- **[Frutiger Aero Playroom](https://github.com/alexkolovsky/frutiger-aero-playroom)** is a playable tour of 2000s web design built with Astro and Three.js.
 
-[More work](https://kolovsky.dev/) · [Checkout testing checklist](https://kolovsky.dev/checkout-check/) · [hi@kolovsky.dev](mailto:hi@kolovsky.dev)
+**[Need an engineer for your store?](https://kolovsky.dev/contact/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=footer)** Send the platform, what you expected and what happened. Please leave out customer and payment details.
