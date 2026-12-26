@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 320" width="1120" height="320" role="img" aria-labelledby="title desc">
+<title id="title">One order. Two purchases?</title>
+<desc id="desc">Example order 1042 has a single payment. The browser and server both report a purchase but send different event IDs.</desc>
+<rect width="1120" height="320" fill="#102b28"/>
+<g font-family="Menlo, Consolas, monospace" font-weight="bold" font-size="19">
+<text x="46" y="55" fill="#ffad70" letter-spacing="2">K O L O V S K Y  /  CHECKOUT  01</text>
+<g font-family="Helvetica Neue,Arial,sans-serif" font-size="68" letter-spacing="-3" fill="#fff9e9">
+<text x="42" y="137">One order.</text>
+<text x="42" y="213">Two purchases?</text>
+</g>
+<path fill="#aac7bc" d="M46 252v25h2v-25zM51 252v25h6v-25zM60 252v25h4v-25zM67 252v25h4v-25zM74 252v25h6v-25zM83 252v25h2v-25zM88 252v25h6v-25zM97 252v25h6v-25zM106 252v25h2v-25zM111 252v25h2v-25zM116 252v25h4v-25zM123 252v25h6v-25zM132 252v25h4v-25zM139 252v25h2v-25zM144 252v25h6v-25zM153 252v25h6v-25zM162 252v25h4v-25zM169 252v25h2v-25zM174 252v25h6v-25zM183 252v25h6v-25zM192 252v25h2v-25zM197 252v25h4v-25zM204 252v25h6v-25zM213 252v25h2v-25zM218 252v25h4v-25zM225 252v25h6v-25zM234 252v25h2v-25zM239 252v25h2v-25zM244 252v25h4v-25zM251 252v25h4v-25zM258 252v25h6v-25zM267 252v25h2v-25zM272 252v25h6v-25zM281 252v25h4v-25zM288 252v25h4v-25zM295 252v25h2v-25z"/>
+<text x="542" y="273" text-anchor="end" fill="#aac7bc">SAMPLE #1042</text>
+<path fill="#faf5e6" d="M607 0H1076V285l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8l-8 8 -8 -8H607Z"/>
+<g fill="#15302c" font-size="23">
+<text x="639" y="52">ORDER #1042</text>
+<rect x="919" y="23" width="123" height="40" rx="4" fill="#c7eacb"/>
+<text x="980" y="51" text-anchor="middle">PAID</text>
+<path d="M639 83H1042M639 217H1042" stroke="#899890" stroke-width="2" stroke-dasharray="7 6"/>
+<g font-size="18" fill="#49615b"><text x="639" y="116">SOURCE</text><text x="1042" y="116" text-anchor="end">EVENT ID</text></g>
+<text x="639" y="155">Browser</text>
+<text x="639" y="194">Server</text>
+<g text-anchor="end"><text x="1042" y="155">purchase-1042</text><text x="1042" y="194">purchase-<tspan fill="#b44412">9817</tspan></text></g>
+<circle cx="650" cy="252" r="10" fill="#e66c34"/>
+<text x="675" y="260" font-size="22">1 payment / 2 event IDs</text>
+</g></g></svg>
