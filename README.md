@@ -1,6 +1,8 @@
-## Alex Kolovskiy · Ecommerce engineer
+## Alex Kolovskiy · Software Engineer
 
-I help store teams fix checkout failures, recover subscriptions and track what customers actually paid for. I spent [nine years building and running CBDistillery’s ecommerce systems](https://kolovskiy.com/work/cbdistillery/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=experience) and [3,200+ hours supporting one WooCommerce store](https://kolovskiy.com/work/woocommerce-operations/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=woocommerce).
+I build web and mobile apps and the APIs behind them. My projects include [InvoiceFoundry](https://kolovskiy.com/work/invoicefoundry/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=invoicefoundry), an invoicing tool for freelancers, and [Grinch Timer](https://kolovskiy.com/work/grinch-timer/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=grinch-timer), an iOS round timer for a kickboxing club in Lviv.
+
+I specialize in ecommerce checkout, payments and subscriptions. I spent [nine years building and running CBDistillery’s ecommerce systems](https://kolovskiy.com/work/cbdistillery/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=experience) and [3,200+ hours supporting one WooCommerce store](https://kolovskiy.com/work/woocommerce-operations/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=woocommerce).
 
 **[Discuss a project →](https://kolovskiy.com/contact/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=brief)** &nbsp; · &nbsp; [Run five checkout checks](https://kolovskiy.com/checkout-check/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=checklist) &nbsp; · &nbsp; [hi@kolovskiy.com](mailto:hi@kolovskiy.com)
 
@@ -35,4 +37,4 @@ For each purchase, I send the same event name and ID from the browser and the se
 - **[ShipCheck](https://github.com/alexkolovsky/shipcheck)** flags duplicate analytics tags, missing product currency and launch blockers. [Preview the HTML report](https://github.com/alexkolovsky/shipcheck/blob/main/docs/report.png).
 - **[nvmpin](https://github.com/alexkolovsky/nvmpin)** keeps global CLI tools working across Node.js versions.
 
-**[Need an engineer for your store?](https://kolovskiy.com/contact/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=footer)** Send the platform, what you expected and what happened. Please leave out customer and payment details.
+**[Tell me about your project →](https://kolovskiy.com/contact/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=footer)** Send a few lines about what you’re building or where you’re stuck. Please leave out customer and payment details.
