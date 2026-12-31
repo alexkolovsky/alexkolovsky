@@ -1,6 +1,6 @@
 ## Alex Kolovskiy · Software Engineer
 
-I build web and mobile apps and the APIs behind them. My projects include [InvoiceFoundry](https://kolovskiy.com/work/invoicefoundry/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=invoicefoundry), an invoicing tool for freelancers, and [Grinch Timer](https://kolovskiy.com/work/grinch-timer/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=grinch-timer), an iOS round timer for a kickboxing club in Lviv.
+I’ve been building software since 2011. Today, I build web and mobile apps, APIs and the systems that connect them. My projects include [InvoiceFoundry](https://kolovskiy.com/work/invoicefoundry/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=invoicefoundry), an invoicing tool for freelancers, and [Grinch Timer](https://kolovskiy.com/work/grinch-timer/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=grinch-timer), an iOS round timer for a kickboxing club in Lviv.
 
 I specialize in ecommerce checkout, payments and subscriptions. I spent [nine years building and running CBDistillery’s ecommerce systems](https://kolovskiy.com/work/cbdistillery/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=experience) and [3,200+ hours supporting one WooCommerce store](https://kolovskiy.com/work/woocommerce-operations/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=woocommerce).
 
