@@ -4,7 +4,12 @@ I help store teams fix checkout failures, recover subscriptions and track what c
 
 **[Discuss a project →](https://kolovskiy.com/contact/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=brief)** &nbsp; · &nbsp; [Run five checkout checks](https://kolovskiy.com/checkout-check/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=checklist) &nbsp; · &nbsp; [hi@kolovskiy.com](mailto:hi@kolovskiy.com)
 
-[![One order. Two purchases? Sample order TEST-42 has one payment. The browser sends sale-42 and the server sends retry-42.](./checkout.svg)](https://alexkolovsky.github.io/checkout-inspector/)
+<a href="https://alexkolovsky.github.io/checkout-inspector/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/alexkolovsky/alexkolovsky/main/checkout-mobile.svg">
+    <img src="./checkout.svg" alt="One order. Two purchases? Sample order TEST-42 has one payment. The browser sends sale-42 and the server sends retry-42." width="1040">
+  </picture>
+</a>
 
 **[Try Checkout Inspector →](https://alexkolovsky.github.io/checkout-inspector/)** In the sample, change the server’s `event_id` from `retry-42` to `sale-42`. The mismatch clears. [View source](https://github.com/alexkolovsky/checkout-inspector)
 
